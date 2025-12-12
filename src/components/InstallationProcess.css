@@ -1,0 +1,145 @@
+.installation-section {
+  padding: 5rem 2rem;
+  background: var(--gradient-bg-light);
+}
+
+.installation-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.process-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  position: relative;
+}
+
+.process-step {
+  position: relative;
+  background: var(--color-bg-white);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px var(--shadow-sm);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.process-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 35px var(--shadow-primary);
+  border-color: var(--color-primary-light);
+}
+
+.step-number {
+  position: absolute;
+  top: -15px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 15px var(--shadow-primary-light);
+}
+
+.step-content {
+  text-align: center;
+}
+
+.step-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, rgba(74, 158, 77, 0.08) 0%, rgba(44, 95, 45, 0.02) 100%);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  color: var(--color-primary-light);
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+
+.process-step:hover .step-icon {
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+  transform: scale(1.1);
+}
+
+.step-content h3 {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.step-content p {
+  color: var(--color-text-tertiary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.step-connector {
+  display: none;
+}
+
+.process-note {
+  margin-top: 4rem;
+  text-align: center;
+  padding: 2rem;
+  background: var(--gradient-primary);
+  border-radius: 15px;
+  color: var(--color-text-white);
+}
+
+.process-note p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.process-note strong {
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .installation-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .process-timeline {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .process-step {
+    padding: 2rem;
+  }
+
+  .step-connector {
+    display: block;
+    position: absolute;
+    bottom: -2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 2.5rem;
+    background: linear-gradient(180deg, var(--color-primary-light) 0%, transparent 100%);
+  }
+
+  .process-step:last-child .step-connector {
+    display: none;
+  }
+}
+

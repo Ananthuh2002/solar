@@ -1,0 +1,223 @@
+.calculator-section {
+  padding: 5rem 2rem;
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+}
+
+.calculator-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.calculator-header .section-title {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.title-icon {
+  font-size: 2rem;
+}
+
+.calculator-header .section-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.calculator-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.calculator-form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form-group {
+  margin-bottom: 2rem;
+}
+
+.form-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  font-size: 1.1rem;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.calculate-btn {
+  width: 100%;
+  padding: 1.2rem;
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px var(--shadow-primary-light);
+}
+
+.calculate-btn:hover {
+  background: var(--gradient-primary-reverse);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--shadow-primary);
+}
+
+.calculator-results {
+  background: var(--color-bg-white);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px var(--shadow-md);
+}
+
+.calculator-results h3 {
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.result-card {
+  background: var(--color-bg-light);
+  padding: 1.5rem;
+  border-radius: 15px;
+  border: 2px solid var(--color-border-light);
+  transition: all 0.3s ease;
+}
+
+.result-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px var(--shadow-sm);
+}
+
+.result-card.primary {
+  grid-column: 1 / -1;
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+  border-color: var(--color-primary-light);
+}
+
+.result-card.highlight {
+  background: linear-gradient(135deg, rgba(74, 158, 77, 0.08) 0%, rgba(44, 95, 45, 0.02) 100%);
+  border-color: var(--color-primary-light);
+}
+
+.result-label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.result-card.primary .result-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.result-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.result-card.primary .result-value {
+  color: #fff;
+  font-size: 2.2rem;
+}
+
+.area-status {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.area-status.sufficient {
+  background: var(--color-primary-light);
+  color: var(--color-text-white);
+}
+
+.area-status.insufficient {
+  background: #ff9800;
+  color: #fff;
+}
+
+.results-note {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.results-note p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .calculator-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .calculator-section {
+    padding: 3rem 1.5rem;
+  }
+
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-card.primary {
+    grid-column: 1;
+  }
+
+  .calculator-form {
+    padding: 2rem;
+  }
+
+  .calculator-results {
+    padding: 2rem;
+  }
+}
+

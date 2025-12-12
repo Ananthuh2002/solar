@@ -1,0 +1,91 @@
+.programs-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Grid layout */
+.program-grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  padding: 10px;
+}
+
+/* CARD STYLE LIKE ISA */
+.program-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  cursor: pointer;
+  transform: translateY(0);
+  display: flex;
+  flex-direction: column;
+}
+
+.program-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 20px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Image */
+.image-wrapper {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.program-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.program-card:hover .program-img {
+  transform: scale(1.1);
+}
+
+/* Content */
+.program-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.program-content h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.program-content p {
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+}
+
+/* Button */
+.program-btn {
+  background: var(--gradient-primary);
+  border: none;
+  color: var(--color-text-white);
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 4px 15px var(--shadow-primary-light);
+}
+
+.program-btn:hover {
+  background: var(--gradient-primary-reverse);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--shadow-primary);
+}

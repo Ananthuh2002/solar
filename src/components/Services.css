@@ -1,0 +1,114 @@
+.services-wrapper {
+  width: 100%;
+  padding: 80px 8%;
+  background: var(--color-bg-light);
+}
+
+.services-title {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Each block row */
+.service-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 50px;
+}
+
+/* Zigzag (reverse layout) */
+.service-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Image */
+.service-img img {
+  width: 500px;
+  max-width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Text */
+.service-content {
+  flex: 1;
+}
+
+.service-content h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.service-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+  margin-bottom: 22px;
+}
+
+/* Button */
+.service-btn {
+  background: var(--gradient-primary);
+  color: var(--color-text-white);
+  padding: 12px 26px;
+  border: none;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+  box-shadow: 0 4px 15px var(--shadow-primary-light);
+}
+
+.service-btn:hover {
+  background: var(--gradient-primary-reverse);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--shadow-primary);
+}
+
+/* ------------------------------- */
+/* RESPONSIVE FOR MOBILE */
+/* ------------------------------- */
+@media (max-width: 900px) {
+  .services-wrapper {
+    padding: 50px 5%;
+  }
+
+  .service-row,
+  .service-row.reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    margin-bottom: 60px;
+  }
+
+  .service-img img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .service-content h3 {
+    font-size: 1.6rem;
+  }
+
+  .service-content p {
+    font-size: 1rem;
+  }
+
+  .service-btn {
+    font-size: 1rem;
+    padding: 10px 22px;
+  }
+}
